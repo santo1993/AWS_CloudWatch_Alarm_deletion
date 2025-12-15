@@ -27,8 +27,9 @@ It uses **boto3** (AWS SDK for Python) to connect to CloudWatch and delete the a
 2. **Dependencies**:
    Install dependencies using:
 
-    pip install boto3 pandas
-
+   ```sh
+   pip install boto3 pandas
+   ```
 
 ---
 
@@ -47,7 +48,10 @@ The script expects an input CSV file (e.g., `alarms_input.csv`) with the followi
 
 1. Save your alarm details in `alarms_input.csv`
 2. Run the script:
-3. python delete_alarms.py
+
+   ```sh
+   python cw_alarm_deletion.py
+   ```
 
 
 3. After execution, check the file `deleted_alarms_output.csv` for results.
